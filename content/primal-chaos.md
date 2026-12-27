@@ -84,7 +84,7 @@ With Elemental Kibble ready, build your elemental army and push into the first r
 
 ### Elemental Bosses
 
-> WARNING: No fliers — they will be grounded on attack.
+> WARNING: Flyers must land before they can damage ground bosses. Flying bosses and boss minions can still be damaged from the air.
 
 **How to Summon** — Elemental Scrolls at the Primal Smithy or find them roaming wild
 
@@ -191,7 +191,7 @@ To advance, you'll need Primal Blood — a key ingredient for crafting Origin To
 
 **Only true Primal creatures drop Primal Blood** — No drops from Tek or Resurrected variants.
 
-> WARNING: Primal creatures apply a Grounded Debuff — flying is completely disabled.
+> WARNING: Flyers must land before they can damage Primal creatures.
 
 ### Defeat Origin Creatures
 
@@ -201,9 +201,9 @@ Slaying Origin creatures grants Origin Tokens needed to summon Demonic and Angel
 
 > WARNING: These fights are tough — bring fully imprinted, buffed Demonic or Angelic tames with quality saddles and healing potions.
 
-### Boss: Skorvax the Demonking
+### Bosses: Skorvax the Demonking & Angelic Golem
 
-Demonic Boss summoned using Origin Tokens.
+The Demonic and Angelic bosses. Each is summoned individually using Origin Tokens.
 
 **Drops** — Chance for Tameable Token, Saddle (craftable in Primal Smithy), higher quality saddles from Ascendant Lootboss
 
@@ -211,15 +211,41 @@ Demonic Boss summoned using Origin Tokens.
 
 The most powerful Origin Boss, summoned with crafted scrolls at the Primal Smithy.
 
-**Phase Mechanics** — Activates invulnerable shield at ~90%, ~50%, and ~10% HP. Kill summoned minions to break shields.
+**Phase Mechanics** — Activates invulnerable shield at 90% HP (3 Origin minions), 50% HP (3 Origin minions), and 20% HP (all 11 Origin minions). Shield only drops once every minion for that phase is defeated — no automatic timeout.
 
-**Tameable Draconis** — Chance to drop Tameable Token. Requires Origin Artifact from Mr. Artifact the Original.
+**Minion Drops** — Each Origin minion has a 100% chance to drop a Tameable Origin summon.
+
+**Tameable Draconis** — Requires Origin Artifact from Mr. Artifact the Original. The tameable version is only slightly stronger than regular Origin creatures.
 
 > Dodoreapers take 80% reduced damage unless affected by Charged Light — bring a Glowtail or other charge pet.
 
+## origins
+
+Origins are elite-tier creatures that bridge the gap between standard progression and the ultimate Nightmare tier.
+
+> STRUCTURE DAMAGE: N/A
+
+### Taming Origins
+
+Tameable Origins can only be summoned using Tameable Tokens, dropped by Draconis minions (100% chance).
+
+**Taming Process:**
+
+1. Weaken to 20% health before torpor will affect them
+2. Keep them below 20% until fully knocked out (they heal quickly)
+3. Requires an Origin Artifact to summon (dropped by Mr. Artifact the Original)
+
+### Origin Passive Buffs
+
+**Self** — 30% resistance and 10% healing
+
+**Allies** — 10% resistance and 5% healing
+
+> Origins are powerful support tames that buff your entire army.
+
 ## colossus
 
-Colossus bosses are elemental titans introduced in the 2026-08-04 Major Content Update. In-game notes call them out as summoned *after* the Draconis "The Original" fight, but their crafting recipe and stat curve sit them **before** Spirit & Chaos in practical progression.
+Colossus bosses are elemental titans summoned *after* the Draconis "The Original" fight. Their crafting recipe and stat curve sit them **before** Spirit & Chaos in practical progression.
 
 ### Colossus Bosses
 
@@ -251,30 +277,6 @@ Devastating AOE attacks and crowd control. Chaos tames dominate in prolonged fig
 
 > Use Spirit and Chaos kibble to prepare for Origin encounters.
 
-## origins
-
-Origins are elite-tier creatures that bridge the gap between standard progression and the ultimate Nightmare tier.
-
-> STRUCTURE DAMAGE: N/A
-
-### Taming Origins
-
-Tameable Origins can only be summoned using Tameable Tokens, dropped by Draconis minions (50% chance).
-
-**Taming Process:**
-
-1. Weaken to 20% health before torpor will affect them
-2. Keep them below 20% until fully knocked out (they heal quickly)
-3. Requires an Origin Artifact to summon (dropped by Mr. Artifact the Original)
-
-### Origin Passive Buffs
-
-**Self** — 30% resistance and 10% healing
-
-**Allies** — 10% resistance and 5% healing
-
-> Origins are powerful support tames that buff your entire army.
-
 ## nightmares
 
 Nightmares represent the ultimate tier of Primal Chaos — devastating creatures that can challenge even the Deathknight.
@@ -287,7 +289,7 @@ Powerful untamable enemies designed to test endgame strength.
 
 **Main Drop** — Primal Bones (used to craft Nightmares and Deathknights)
 
-> WARNING: Grounded Debuff — fliers disabled. Extremely high damage.
+> WARNING: Flyers must land before they can damage Primal Resurrected creatures. Extremely high damage.
 
 ### Nightmare Bosses
 
@@ -323,11 +325,15 @@ Loot Bosses provide progressively better rewards as they evolve through tiers.
 
 ### Evolution Mechanic
 
-Kill a Loot Boss to guarantee its evolution. The upgraded version spawns near the dead body and will be passive (unless you stand right next to it).
+Loot Bosses spawn with 10 seconds of spawn protection, with a visible timer above their head. Once a Loot Boss drops below 10% health, a 30-second evolution countdown begins.
+
+**Kill during the countdown** — You get the current tier's loot.
+
+**Let the countdown finish** — The boss evolves into the next tier.
 
 **Persistence** — Maximum of 6 Loot Bosses can exist on the map at once.
 
-**Drops** — Only Loot Bosses drop saddles. Drops scale upward — each higher tier inherits the saddle drop pool of all tiers below it.
+**Drops** — Only Loot Bosses drop saddles. Drops scale upward — each higher tier inherits the saddle drop pool of all tiers below it. Loot is guaranteed and persists on the ground even if your dino's inventory fills up.
 
 ### Loot Boss Tiers
 
